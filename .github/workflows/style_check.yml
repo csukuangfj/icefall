@@ -93,7 +93,7 @@ jobs:
               cd /icefall
               git config --global --add safe.directory /icefall
 
-              python3 -m pip install --upgrade black==22.3.0 click==8.1.0
+              python3 -m pip install --upgrade black==21.6b0 click==8.0.4
               black --check --diff .
 
       - name: Run isort
